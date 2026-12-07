@@ -35,6 +35,8 @@ To run the server locally and develop for the site:
 
 `hugo server -F -D`
 
+(`-F` shows posts with publish date into the future, `-D` shows posts that are tagged as draft)
+
 Then go to: `localhost:1313` to view the website (or the port that is printed in the terminal)
 
 When you are happy with the results you can also built and deploy the site to the `/public` folder:
