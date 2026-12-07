@@ -25,9 +25,11 @@ Check if the installation worked correctly by running:
 
 `hugo version` (the version should be v0.112.0 or later)
 
-Now clone this repository to your computer: 
+First create a fork of this repository. [Follow instructions here](#contribute)
 
-`git clone --recurse-submodules https://github.com/netherlands-coding-live/netherlands-coding-live.github.io.git`
+Now clone your forked repository to your computer: 
+
+`git clone --recurse-submodules https://github.com/your-name/netherlands-coding-live.github.io.git`
 
 To run the server locally and develop for the site:
 
